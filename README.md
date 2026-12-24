@@ -8,6 +8,14 @@ app_port: 7860
 pinned: false
 ---
 
+## Team and attribution
+
+Team: Rowan Mahmoud, Merhan Medhat, Rewan Hany, and Hanaa Abu El-Saoud.
+
+- Original repository: [Merhan Medhat's ugentix-v2](https://github.com/merhanmedhat2006-max/ugentix-v2)
+- Rowan's contribution: I contributed to several parts of the project.
+
+
 <div align="center">
 
 <img src="ugentix-backend/frontend_dist/apple-touch-icon.png" width="88" alt="UGENTIX logo">
